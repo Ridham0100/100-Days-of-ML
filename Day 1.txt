@@ -1,0 +1,148 @@
+Day 1 of 100 days ML 
+
+
+1. Bias - Variance
+2.Reduce
+3.How to detect them ?
+4. Cross validation - learning curve ?
+
+1️⃣ What is Bias?
+
+Bias is the error due to wrong assumptions in the model.
+
+👉 It tells how far the model’s average prediction is from the true function.
+
+High Bias model
+
+Too simple
+
+Strong assumptions
+
+Cannot capture the true pattern
+
+Symptoms
+
+High training error
+
+High test error
+
+Underfitting
+
+Examples
+
+Linear regression on non-linear data
+
+Shallow decision tree (max_depth = 1)
+
+📌 “Bias measures how much we miss the target on average.”
+
+2️⃣ What is Variance?
+
+Variance is the error due to sensitivity to training data.
+
+👉 It tells how much the model’s prediction changes if the dataset changes.
+
+High Variance model
+
+Too complex
+
+Memorizes data
+
+Fits noise
+
+Symptoms
+
+Very low training error
+
+High test error
+
+Overfitting
+
+Examples
+
+Decision tree with no depth limit
+
+k-NN with k = 1
+
+High-degree polynomial regression
+
+📌 “Variance measures how unstable the model is.”
+
+Total Error=Bias2+Variance+Irreducible Error
+
+7️⃣ How to Reduce Bias?
+
+Use more complex model
+
+Add more features
+
+Reduce regularization
+
+Increase training time
+
+Examples
+
+Increase polynomial degree
+
+Increase tree depth
+
+8️⃣ How to Reduce Variance?
+
+More training data
+
+Simpler model
+
+Regularization (L1, L2)
+
+Ensemble methods
+
+Examples
+
+Random Forest
+
+Bagging
+
+Dropout (NNs)
+
+
+
+🔍 Techniques to Detect Bias and Variance
+1. Learning Curves
+- How it works: Plot training error vs validation error as dataset size increases.
+- Detection:
+- High Bias (Underfitting): Both training and validation errors remain high.
+- High Variance (Overfitting): Training error is low, but validation error is high.
+
+2. Cross-Validation
+- How it works: Split data into multiple folds and evaluate performance across them.
+- Detection:
+- High Bias: Poor performance across all folds.
+- High Variance: Performance varies significantly between folds.
+
+3. Error Decomposition
+- How it works: Break down total error into bias, variance, and irreducible error.
+- Detection:
+- Bias: Systematic error due to oversimplification.
+- Variance: Fluctuations in predictions due to sensitivity to training data.
+
+
+4. Residual Analysis
+- How it works: Analyze differences between predicted and actual values.
+- Detection:
+- Bias: Residuals show consistent patterns (e.g., always underpredicting).
+- Variance: Residuals fluctuate wildly across samples.
+
+5. Model Comparison
+- How it works: Train models of varying complexity (e.g., linear regression vs random forest).
+- Detection:
+- If simple models perform poorly → bias problem.
+- If complex models perform inconsistently → variance problem.
+
+6. Bootstrapping & Resampling
+- How it works: Train models on different subsets of data.
+- Detection:
+- High Variance: Predictions vary widely across subsets.
+- High Bias: Predictions are consistently off-target across subsets.
+ 
+
+
