@@ -4,7 +4,6 @@ Day 1 of 100 days ML
 1. Bias - Variance
 2.Reduce
 3.How to detect them ?
-4. Cross validation - learning curve ?
 
 1️⃣ What is Bias?
 
@@ -144,5 +143,6 @@ Dropout (NNs)
 - High Variance: Predictions vary widely across subsets.
 - High Bias: Predictions are consistently off-target across subsets.
  
+
 
 
