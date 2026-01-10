@@ -1,0 +1,102 @@
+What is Data Preprocessing?
+
+Data preprocessing is the process of cleaning, transforming, and preparing raw data so that it can be effectively used by machine learning models.
+
+One-liner (Interview ready):
+
+Preprocessing converts raw, messy data into a model-ready format.
+
+2️⃣ Why is Data Preprocessing Important?
+
+📌 Because real-world data is dirty:
+
+Missing values
+
+Outliers
+
+Duplicate rows
+
+Different scales
+
+Categorical variables
+
+❗ Interview Quote:
+
+“Garbage in → Garbage out”
+
+3️⃣ What is EDA (Exploratory Data Analysis)?
+
+EDA is the process of analyzing data to understand its structure, patterns, relationships, and anomalies before modeling.
+
+EDA helps you:
+
+Understand feature distributions
+
+Detect outliers
+
+Identify correlations
+
+Choose the right model
+
+4️⃣ Difference: Data Preprocessing vs EDA
+EDA	Preprocessing
+Understand data	Clean & transform data
+Visualization-heavy	Transformation-heavy
+Happens before modeling	Happens before modeling
+
+✔ Both are mandatory.
+
+5️⃣ Common Data Preprocessing Steps (MUST MEMORIZE)
+
+Handling missing values
+
+Handling outliers
+
+Encoding categorical variables
+
+Feature scaling
+
+Feature selection
+
+Train-test split
+
+6️⃣ Real-Life Example (Interview Gold)
+
+House Price Prediction Dataset
+
+Missing values → fill with median
+
+Categorical → one-hot encoding
+
+Scale numeric features
+
+Remove extreme outliers
+
+Split into train & test
+
+7️⃣ What Happens If You Skip Preprocessing?
+
+❌ Poor accuracy
+❌ Biased model
+❌ Slow convergence
+❌ Model failure
+
+Interviewers often ask:
+
+“Why is my model performing badly even after using a good algorithm?”
+
+✔ Answer: Poor preprocessing
+
+🎯 REV 1 – Interview Questions
+
+Answer these (short & clear):
+
+What is data preprocessing?
+
+What is EDA and why is it needed?
+
+Difference between EDA and preprocessing?
+
+Name 5 common preprocessing steps.
+
+Can we train ML models on raw data?
